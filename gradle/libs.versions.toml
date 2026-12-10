@@ -8,7 +8,7 @@ coroutines = "1.11.0"
 # Maintenance
 compatibility = "0.18.2"
 publish = "0.33.0"
-ktlintPlugin = "14.2.0"
+ktlintPlugin = "15.0.1"
 ktlint = "1.2.1"
 
 [libraries]
